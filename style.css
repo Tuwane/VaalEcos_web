@@ -1,0 +1,60 @@
+/*===============body==================*/
+body{
+	padding : 0;
+	margin	: 0;
+font-family	:Helvetica;
+}
+
+/*===============top==================*/
+#top{
+    
+    right:0;
+    z-index: 500;
+    width:100%;
+    height: 80px;
+    background-color: darkcyan;
+    padding: 1px;
+    text-align: center;
+    
+}
+
+/*heading The name of the team */
+
+#heading{
+text-align:center;
+color: blue;
+text-decoration: none;
+font-size:larger;
+font-weight: 800;
+border:8px solid black;
+padding:15px;
+width:320px;
+height:110px;
+font-family:Arial, Helvetica, sans-serifl;
+margin:auto;
+
+
+
+
+}
+#pList{
+font-size: large;
+font-weight: 500;
+text-size-adjust: 3px;
+text-align:center;
+border-bottom: aquamarine;
+border: 5px solid black;
+width: 300px;
+float: right;
+
+}
+#pList a{
+    color:black;
+}
+
+#Home-menu{
+    text-align: center;
+    color:blue;
+    font-size: larger;
+    font-weight: 1000;
+}
