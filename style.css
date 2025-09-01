@@ -2,7 +2,7 @@
 body{
 	padding : 0;
 	margin	: 0;
-    background-image: url('images/pk1.jpg');
+    
 font-family	:Helvetica;
 }
 /*=================Menu=================*/
@@ -10,6 +10,9 @@ font-family	:Helvetica;
     float:left;
     background: rgba(0, 0, 0, 0);
     padding:1px;
+    background-color: rgba(94, 2, 2, 0.082);
+    width:100%;
+    position:fixed;
 }
 #Home-menu a{
     text-decoration: none;
@@ -28,9 +31,9 @@ font-family	:Helvetica;
 #title{
     
     margin:auto;
-    width:350px;
     justify-content: center;
     border:kill;
+    background-color:rgba(144, 238, 175, 0.664);
     
 }
 #title, .title1{
@@ -39,7 +42,7 @@ font-family	:Helvetica;
     justify-content: center;
     padding:10px;
     font-size: 3rem;
-    
+
 
 }
 
@@ -53,13 +56,16 @@ font-family	:Helvetica;
 
 /*---------------slog------------------------*/
 div.slog{
-    color:blue;
+    color:rgba(0, 110, 255, 0.24);
     position:fixed;
     bottom:0;
     left:460px;
-    top:700px;
+    top:800px;
     font-size:2rem;
     text-decoration: transparent;
     font-weight: 700;
-    
+        
+}
+#main {
+    background-repeat: -y;
 }
